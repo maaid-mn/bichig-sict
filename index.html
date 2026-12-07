@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="mn" translate="no" class="booting">
+  <head>
+    <meta charset="utf-8" /><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval' https://challenges.cloudflare.com; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://api.bichig.dev https://texlive-packages.bataak.workers.dev https://gitlab.com https://api.github.com https://git-auth.bataak.workers.dev wss://collab.bichig.dev https://raw.githubusercontent.com https://gist.githubusercontent.com; worker-src 'self'; manifest-src 'self'; frame-src https://challenges.cloudflare.com blob:; base-uri 'self'; form-action 'self'; object-src 'none'" />
+    <meta name="google" content="notranslate" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#17150f" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
+    <meta name="apple-mobile-web-app-title" content="Алдаа шалгагч" />
+    <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+    <link
+      rel="preload"
+      href="/fonts/pt-serif-mn-400-v1.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin=""
+    />
+    <link
+      rel="preload"
+      href="/fonts/pt-serif-mn-700-v1.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin=""
+    />
+    <title>Монгол үгийн алдаа шалгагч, засагч — онлайн, үнэгүй, офлайн</title>
+    <meta
+      name="description"
+      content="Монгол, англи үгийн алдааг интернет хөтөч дээр шууд шалгах, засах үнэгүй хэрэгсэл. Суулгах шаардлагагүй, офлайн ажиллана. Word, PowerPoint, PDF, LaTeX, Markdown файл засах, албан бичиг, өргөдлийн загвар. Бичвэр сервер уруу илгээгдэхгүй."
+    />
+    <link rel="canonical" href="https://bichig.sict.edu.mn/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="bichig.dev" />
+    <meta property="og:locale" content="mn_MN" />
+    <meta property="og:url" content="https://bichig.sict.edu.mn/" />
+    <meta property="og:title" content="Монгол үгийн алдаа шалгагч" />
+    <meta
+      property="og:description"
+      content="Монгол, англи үгийн алдааг интернет хөтөч дээр шууд шалгах, засах үнэгүй хэрэгсэл. Суулгах шаардлагагүй, офлайн ажиллана. Word, PowerPoint, PDF, LaTeX, Markdown файл засах, албан бичиг, өргөдлийн загвар. Бичвэр сервер уруу илгээгдэхгүй."
+    />
+    <meta property="og:image" content="https://bichig.sict.edu.mn/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Алдаатай үгс улаанаар зурагдсан бичвэр, алдаатай үгсийн жагсаалт, үгийн тайлбар"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Монгол үгийн алдаа шалгагч",
+        "alternateName": [
+          "Монгол үгийн алдаа засагч",
+          "Монгол үгийн алдаа хянагч"
+        ],
+        "url": "https://bichig.sict.edu.mn/",
+        "description": "Монгол, англи үгийн алдааг интернет хөтөч дээр шууд шалгах, засах үнэгүй хэрэгсэл. Суулгах шаардлагагүй, офлайн ажиллана. Word, PowerPoint, PDF, LaTeX, Markdown файл засах, албан бичиг, өргөдлийн загвар. Бичвэр сервер уруу илгээгдэхгүй.",
+        "inLanguage": ["mn", "en"],
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Windows, macOS, Linux, Android, iOS",
+        "browserRequirements": "Requires JavaScript",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "MNT" },
+        "image": "https://bichig.sict.edu.mn/og.png",
+        "softwareHelp": {
+          "@type": "CreativeWork",
+          "url": "https://bichig.sict.edu.mn/zaavar/"
+        },
+        "sameAs": [
+          "https://zuv.bichig.dev/",
+          "https://github.com/bataak/spellchecker"
+        ]
+      }
+    </script>
+
+    <link rel="stylesheet" href="boot.css" />
+    <script src="/app-init.js"></script>
+    <script type="module" crossorigin src="/assets/index-yz24i9_Y.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-XKyaHtl9.js">
+    <link rel="modulepreload" crossorigin href="/assets/attempt-C_BetiHc.js">
+    <link rel="modulepreload" crossorigin href="/assets/htmlutil-D0XmZLRO.js">
+    <link rel="modulepreload" crossorigin href="/assets/text-CMvUsxJB.js">
+    <link rel="modulepreload" crossorigin href="/assets/tablelook-eQhsTt8O.js">
+    <link rel="modulepreload" crossorigin href="/assets/markdown-DfcDXoGI.js">
+    <link rel="modulepreload" crossorigin href="/assets/defineProperty-BbfpZ9Tg.js">
+    <link rel="modulepreload" crossorigin href="/assets/texsource-1q19JZnO.js">
+    <link rel="modulepreload" crossorigin href="/assets/texproject-CndtO01k.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-BLdHbfdN.js">
+    <link rel="modulepreload" crossorigin href="/assets/html-DzA0R2oC.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-CH3OD18q.css">
+  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+  <body>
+    <main>
+      <header class="topbar">
+        <h1>Монгол үгийн алдаа шалгагч</h1>
+        <p id="statusText" class="subtitle">Ачаалж байна…</p>
+      </header>
+      <div class="workspace">
+        <div class="editor-wrap has-gutter">
+          <div id="backdrop" class="backdrop" aria-hidden="true"></div>
+          <textarea
+            id="editor"
+            class="editor"
+            spellcheck="false"
+            autocorrect="off"
+            autocapitalize="sentences"
+            autocomplete="off"
+            placeholder=""
+            aria-label="Шалгах бичвэр"
+          ></textarea>
+          <button
+            id="decodeBtn"
+            class="decode-btn"
+            type="button"
+            title="Кирилл үсэг буруу кодчилолтой байна — зөв болгож хөрвүүлэх"
+            hidden=""
+          >
+            Үсэг таниулах
+          </button>
+          <button
+            id="cleanBtn"
+            class="decode-btn"
+            type="button"
+            title="HTML шошго эсвэл буруу үсэг (v, є, ї) байна — цэвэрлэх"
+            hidden=""
+          >
+            Цэвэрлэх
+          </button>
+        </div>
+        <div id="emptyState" class="empty-state" aria-hidden="true">
+          <p class="empty-title">Энд бичвэрээ оруулна уу…</p>
+          <p id="emptyNoteInfo" class="empty-note">
+            Улаанаар зурагдсан үг бүрийг алдаанд тооцож болохгүй, энэ нь үгийн
+            алдаа шалгах толинд хараахан бүртгэгдээгүй байж болно.
+          </p>
+          <p id="emptyNoteAction" class="empty-note">
+            Ап ашиглах заавар: https://bichig.sict.edu.mn/zaavar/
+          </p>
+        </div>
+        <aside
+          id="errorPanel"
+          class="error-panel"
+          aria-label="Алдаатай үгсийн жагсаалт"
+        >
+          <div class="error-panel-head">
+            <span id="errorPanelTitle" class="error-panel-title"
+              >Алдаатай үгс</span
+            >
+            <button
+              id="copyErrorsBtn"
+              class="error-copy"
+              type="button"
+              title="Жагсаалтыг хуулах"
+              aria-label="Алдаатай үгсийн жагсаалтыг хуулах"
+            >
+              <svg
+                viewbox="0 0 24 24"
+                width="16"
+                height="16"
+                fill="none"
+                stroke="currentcolor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="9" y="9" width="11" height="11" rx="2"></rect>
+                <path
+                  d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"
+                ></path>
+              </svg>
+            </button>
+          </div>
+          <div id="errorList" class="error-list"></div>
+          <div class="error-panel-foot">
+            <a class="ignore-list-link" href="#" title="Алгасах үгийн жагсаалт"
+              ><svg
+                viewbox="0 0 16 16"
+                width="13"
+                height="13"
+                fill="none"
+                stroke="currentcolor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M3 8h10"></path>
+              </svg>
+              Үг алгасах</a
+            >
+            <a
+              class="suggest-word"
+              href="https://github.com/bataak/dict-mn"
+              target="_blank"
+              rel="noopener noreferrer"
+              title="Толинд бүртгэгдээгүй үгийг үндсэн санд нэмүүлэх"
+              ><svg
+                viewbox="0 0 16 16"
+                width="13"
+                height="13"
+                fill="none"
+                stroke="currentcolor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                aria-hidden="true"
+              >
+                <path d="M8 3v10M3 8h10"></path>
+              </svg>
+              Үг мэдэгдэх</a
+            >
+          </div>
+        </aside>
+      </div>
+      <nav class="toolbar">
+        <a
+          class="tbtn tlink"
+          href="https://zuv.bichig.dev/book/"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Монгол үсгийн дүрмийн толь — zuv.bichig.dev"
+          >Толь</a
+        >
+        <a
+          class="tbtn tlink"
+          href="https://zuv.bichig.dev/core/"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Монгол үсгийн дүрэм"
+          >Дүрэм</a
+        >
+        <a
+          class="tbtn tlink"
+          href="https://github.com/bataak/spellchecker"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Төслийн хөгжүүлэлт — github.com"
+          >GitHub</a
+        >
+        <span id="appVersion" class="tver"></span>
+        <button
+          id="appReloadBtn"
+          class="treload"
+          type="button"
+          title="Шинэ хувилбарыг ашиглахын тулд ачаалах товчийг дарна уу"
+          aria-label="Шинэ хувилбарыг ачаалах"
+          hidden=""
+        >
+          <svg
+            viewbox="0 0 24 24"
+            width="13"
+            height="13"
+            fill="none"
+            stroke="currentcolor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <polyline points="1 4 1 10 7 10"></polyline>
+            <path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"></path>
+          </svg>
+        </button>
+        <a class="tbtn tlink ignorectl" data-tool="ignored" href="#" title="Алгасах үгийн жагсаалт"
+          >Үг алгасах</a
+        >
+        <a
+          class="tbtn tlink suggestctl" data-tool="propose"
+          href="https://github.com/bataak/dict-mn"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Толинд шинэ үг санал болгох"
+          >Үг мэдэгдэх</a
+        >
+        <button
+          id="fontDecBtn" data-tool="font"
+          class="tbtn tbtn-icon fontctl"
+          type="button"
+          title="Үсэг жижгэрүүлэх"
+          aria-label="Үсэг жижгэрүүлэх"
+        >
+          A−
+        </button>
+        <button
+          id="fontResetBtn" data-tool="font"
+          class="tbtn tbtn-icon fontctl"
+          type="button"
+          title="Үсгийн анхны хэмжээг сэргээх"
+          aria-label="Үсгийн анхны хэмжээг сэргээх"
+        >
+          A
+        </button>
+        <button
+          id="fontIncBtn" data-tool="font"
+          class="tbtn tbtn-icon fontctl"
+          type="button"
+          title="Үсэг томруулах"
+          aria-label="Үсэг томруулах"
+        >
+          A+
+        </button>
+        <button
+          id="themeBtn" data-tool="theme"
+          class="tbtn tbtn-icon"
+          type="button"
+          title="Гэрэлтэй / бараан"
+          aria-label="Гэрэлтэй / бараан"
+        >
+          <svg
+            class="icon-moon"
+            viewbox="0 0 24 24"
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentcolor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M20.5 12.75A8.5 8.5 0 1 1 11.25 3.5 6.6 6.6 0 0 0 20.5 12.75z"
+            ></path>
+          </svg>
+          <svg
+            class="icon-sun"
+            viewbox="0 0 24 24"
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentcolor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4.55"></circle>
+            <line x1="12" y1="2" x2="12" y2="3.82"></line>
+            <line x1="12" y1="20.18" x2="12" y2="22"></line>
+            <line x1="4.93" y1="4.93" x2="6.22" y2="6.22"></line>
+            <line x1="17.78" y1="17.78" x2="19.07" y2="19.07"></line>
+            <line x1="2" y1="12" x2="3.82" y2="12"></line>
+            <line x1="20.18" y1="12" x2="22" y2="12"></line>
+            <line x1="4.93" y1="19.07" x2="6.22" y2="17.78"></line>
+            <line x1="17.78" y1="6.22" x2="19.07" y2="4.93"></line>
+          </svg>
+        </button>
+        <button
+          id="findBtn" data-tool="find"
+          class="tbtn tbtn-icon"
+          type="button"
+          title="Хайх, солих"
+          aria-label="Хайх, солих"
+        >
+          <svg
+            viewbox="0 0 24 24"
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentcolor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="16" y1="16" x2="21" y2="21"></line>
+          </svg>
+        </button>
+        <button
+          id="defineBtn" data-tool="define"
+          class="tbtn tbtn-icon defctl"
+          type="button"
+          title="Үгийн тайлбар харах"
+          aria-label="Үгийн тайлбар харах"
+        >
+          <svg
+            viewbox="0 0 24 24"
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentcolor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M12 6.5C9.6 4.6 6 4.1 2.5 4.6v14c3.5-.5 7.1 0 9.5 1.9 2.4-1.9 6-2.4 9.5-1.9v-14c-3.5-.5-7.1 0-9.5 1.9zM12 6.5v14"
+            ></path>
+          </svg>
+        </button>
+        <button
+          id="settingsBtn"
+          class="tbtn tbtn-icon"
+          type="button"
+          title="Тохиргоо"
+          aria-label="Тохиргоо"
+        >
+          <svg
+            viewbox="0 0 24 24"
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentcolor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="3"></circle>
+            <path
+              d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"
+            ></path>
+          </svg>
+        </button>
+        <a
+          id="helpBtn"
+          class="tbtn tbtn-icon tlink"
+          href="/zaavar/"
+          target="_blank"
+          rel="noopener"
+          title="Тусламж — ашиглах заавар"
+          aria-label="Тусламж — ашиглах заавар"
+          ><svg
+            viewbox="0 0 24 24"
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentcolor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+            <line x1="12" y1="17" x2="12.01" y2="17"></line></svg
+        ></a>
+        <button
+          id="reportBtn"
+          class="tbtn tbtn-icon reportctl"
+          type="button"
+          title="Алдаа мэдээлэх — Техник мэдээлэл автоматаар хавсаргагдах бөгөөд түүнийг GitHub дээр засах боломжтой"
+          aria-label="Алдаа мэдээлэх"
+          aria-description="Техник мэдээлэл автоматаар хавсаргагдах бөгөөд түүнийг GitHub дээр засах боломжтой"
+        >
+          <svg
+            viewbox="0 0 24 24"
+            width="16"
+            height="16"
+            fill="none"
+            stroke="currentcolor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M8.67 7.56a3.33 3.33 0 0 1 6.66 0"></path>
+            <rect
+              x="6.44"
+              y="7.56"
+              width="11.11"
+              height="14.44"
+              rx="5.56"
+            ></rect>
+            <line x1="12" y1="11.44" x2="12" y2="22"></line>
+            <line x1="6.44" y1="12.56" x2="2" y2="11.44"></line>
+            <line x1="17.56" y1="12.56" x2="22" y2="11.44"></line>
+            <line x1="6.44" y1="17.56" x2="2.56" y2="19.78"></line>
+            <line x1="17.56" y1="17.56" x2="21.44" y2="19.78"></line>
+            <line x1="9.78" y1="4.22" x2="8.11" y2="2"></line>
+            <line x1="14.22" y1="4.22" x2="15.89" y2="2"></line>
+          </svg>
+        </button>
+        <span id="reportNote" class="tnote" role="status" hidden=""
+          >Интернетэд холбогдсон үед дахин оролдоно уу</span
+        >
+        <button
+          id="clearBtn" data-tool="clear"
+          class="tbtn"
+          type="button"
+          title="Талбарыг цэвэрлэх"
+        >
+          Цэвэрлэх
+        </button>
+        <button
+          id="pasteBtn" data-tool="paste"
+          class="tbtn"
+          type="button"
+          title="Хуулсан бичвэрийг гаргах"
+        >
+          Буулгах
+        </button>
+        <button id="copyBtn" data-tool="copy" class="tbtn" type="button" title="Бичвэр хуулах">
+          Хуулах
+        </button>
+        <button
+          id="collabBtn" data-tool="collab"
+          class="tbtn"
+          type="button"
+          title="Энэ талбарын бичвэрийг бусадтай хамтран засах"
+          aria-pressed="false"
+        >
+          Хамтрах
+        </button>
+        <button
+          id="saveBtn"
+          class="tbtn"
+          type="button"
+          title="Бичвэрийг файл болгож хадгалах"
+        >
+          Хадгалах
+        </button>
+        <button
+          id="printBtn" data-tool="print"
+          class="tbtn"
+          type="button"
+          title="Хэвлэх"
+          hidden=""
+        >
+          Хэвлэх
+        </button>
+        <button
+          id="openBtn"
+          class="tbtn openctl"
+          type="button"
+          aria-haspopup="menu"
+        >
+          Файл нээх
+        </button>
+        <button id="pickBtn" type="button" hidden="">Файл сонгох</button>
+        <input
+          id="openFile"
+          type="file"
+          multiple=""
+          accept=".txt,.md,.markdown,.text,.tex,.ltx,text/plain,text/markdown,text/x-tex,.docx,.pptx,.odt,.odp,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.openxmlformats-officedocument.presentationml.presentation,application/vnd.oasis.opendocument.text,application/vnd.oasis.opendocument.presentation,.pdf,application/pdf,.zip,application/zip"
+          hidden=""
+        />
+      </nav>
+    </main>
+    <div id="popover" class="popover" hidden=""></div>
+  </body>
+</html>

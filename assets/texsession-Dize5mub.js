@@ -1,0 +1,1 @@
+var e={starting:null,live:null,queue:Promise.resolve(),running:null,packageNotice:null};function t(t){e.packageNotice=t}export{t as onTexPackage,e as session};

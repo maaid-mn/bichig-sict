@@ -1,0 +1,1 @@
+function e(e,t,n=`{`,r=`}`){let i=0;for(let a=t;a<e.length;a++){let t=e[a];if(t===`\\`)a++;else if(t===n)i++;else if(t===r&&--i===0)return a+1}return-1}export{e as t};
