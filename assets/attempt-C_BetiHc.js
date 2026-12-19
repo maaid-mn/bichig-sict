@@ -1,0 +1,1 @@
+function e(e,t,n){try{return e()}catch(e){return n?.(e),t}}async function t(e,t,n){try{return await e()}catch(e){return n?.(e),t}}export{t as n,e as t};

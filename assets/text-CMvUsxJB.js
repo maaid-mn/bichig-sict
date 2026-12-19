@@ -1,0 +1,3 @@
+function e(e,t){let n=0;for(;t-n>0&&e.charCodeAt(t-n-1)===92;)n+=1;return n%2==1}function t(e,t){return t<=0?0:e.lastIndexOf(`
+`,t-1)+1}function n(e,t){let n=e.indexOf(`
+`,t);return n<0?e.length:n}function r(e,r){return r<0||r>e.length?``:e.slice(t(e,r),n(e,r))}function i(e){return e>=65&&e<=90||e>=97&&e<=122}var a=/\p{M}|\p{Regional_Indicator}|\u200d|[\u{10000}-\u{10ffff}]/u,o=null;function s(e){return a.test(e)?(o??(o=new Intl.Segmenter(void 0,{granularity:`grapheme`})),Array.from(o.segment(e)).length):e.length}export{n as a,r as i,e as n,t as o,i as r,s as t};

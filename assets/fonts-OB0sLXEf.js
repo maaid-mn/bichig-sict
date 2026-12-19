@@ -1,0 +1,1 @@
+var e={"Times New Roman":`Liberation Serif`,Arial:`Liberation Sans`,"Courier New":`Liberation Mono`};function t(t){return e[t]??t}export{t};
